@@ -1,0 +1,11 @@
+imports pandas as pd
+df=pd.read_csv('C:/Users/ateef/OneDrive/Desktop/Coding/Python All shortcuts/PYWEEK/Day - 3/ipl-matches.csv')
+print(df.head(3))
+print(df.shape)
+print(df['Team 1'].unique())
+print(df['Season'].value_counts())
+print(df['Winning Team'].value_counts().head(1))
+print(df['WinningTeam'][df['WinningTeam']=='MumbaiIndians'])
+print(df[df['Superover']=='Y'])
+print(df[df['City']=='Kolkata'])
+print(((df[(df['TossWinner'])==(df['WinningTeam'])]).shape[0]/df.shape[0])*100)
